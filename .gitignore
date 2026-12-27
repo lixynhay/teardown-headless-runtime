@@ -1,0 +1,15 @@
+node_modules/
+out/
+reports/
+*.log
+*.jsonl
+*.vox
+*.tde
+*.bin
+*.exe
+*.dll
+*.pdb
+*.mp4
+*.ogg
+*.dds
+.env
